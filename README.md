@@ -1,5 +1,7 @@
 <p align="center"><img src="assets/banner.svg" width="100%" alt="Advanced Lane Finding: Curved lanes, road curvature and the car's offset from centre"></p>
 
+> *A learning project from 2018, kept for reference and no longer maintained. Newer work is on [the project map](https://sharathsrini.github.io/map/).*
+
 Straight-line lane detection breaks on curves. This pipeline corrects the camera's lens distortion, isolates lane paint by colour and edge strength, warps the road into a bird's-eye view, fits a curve to each line, and draws the lane back onto the video along with how sharply the road bends and how far the car sits from the centre.
 
 ### How it works
@@ -39,6 +41,10 @@ jupyter notebook "Project-Advance Lane Detection.ipynb"
 ```
 
 Built during the Udacity Self-Driving Car Engineer Nanodegree. For the simpler straight-line version see [Lane Detection Using Computer Vision](https://github.com/sharathsrini/Lane-Detection-Using-Computer-Vision).
+
+### Credits
+
+A project of Udacity's Self-Driving Car Engineer Nanodegree. The brief, the calibration images and the road videos are Udacity's.
 
 ---
 
